@@ -22,13 +22,14 @@ What each feature is for, how it behaves, and its limits. No code knowledge need
 - [Coverage](Coverage): bars on every line, and the tests that ran it
 - [Debugging](Debugging): `▷ Debug` one test with breakpoints
 - [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks): many projects in one window, Jest + Vitest + pytest side by side
+- [AI assistants](AI-assistants): Copilot, Cursor and terminal agents read live results and rerun tests themselves
 
 ## Requirements
 
 What the extension must do, each requirement linked to the tests that check it.
 
 - [Project-wide requirements](Project-wide-requirements): rules every feature follows (zero config, never touch the user's project, the resource budget…)
-- [Test runs](Test-runs-requirements) · [Test Explorer and editor](Test-Explorer-and-editor-requirements) · [On-save reruns](On-save-reruns-requirements) · [Results panel](Results-panel-requirements) · [Coverage](Coverage-requirements) · [Debugging](Debugging-requirements) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-requirements)
+- [Test runs](Test-runs-requirements) · [Test Explorer and editor](Test-Explorer-and-editor-requirements) · [On-save reruns](On-save-reruns-requirements) · [Results panel](Results-panel-requirements) · [Coverage](Coverage-requirements) · [Debugging](Debugging-requirements) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-requirements) · [AI assistants](AI-assistants-requirements)
 
 Requirements marked ⚠️ have no automated test yet.
 
@@ -39,7 +40,7 @@ How the code is organised and how to work on it.
 - [Developer guide](Developer-Guide): setup, build, logging, adding a framework, tests, releases
 - [Architecture](Architecture): packages, data model, execution flow, key decisions
 - Feature designs:
-  - [Test runs](Test-runs-design) · [Test Explorer and editor](Test-Explorer-and-editor-design) · [On-save reruns](On-save-reruns-design) · [Results panel](Results-panel-design) · [Coverage](Coverage-design) · [Debugging](Debugging-design) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-design)
+  - [Test runs](Test-runs-design) · [Test Explorer and editor](Test-Explorer-and-editor-design) · [On-save reruns](On-save-reruns-design) · [Results panel](Results-panel-design) · [Coverage](Coverage-design) · [Debugging](Debugging-design) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-design) · [AI assistants](AI-assistants-design)
 - [Framework feature matrix](Framework-feature-matrix): what each framework supports
 - [AI context](AI-context): a dense summary of the codebase for AI coding assistants
 

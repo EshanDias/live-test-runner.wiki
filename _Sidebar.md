@@ -8,6 +8,7 @@
 - [Coverage](Coverage)
 - [Debugging](Debugging)
 - [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks)
+- [AI assistants](AI-assistants)
 
 **Requirements**
 - [Project-wide requirements](Project-wide-requirements)
@@ -18,6 +19,7 @@
 - [Coverage: requirements](Coverage-requirements)
 - [Debugging: requirements](Debugging-requirements)
 - [Monorepos and mixed frameworks: requirements](Monorepos-and-mixed-frameworks-requirements)
+- [AI assistants: requirements](AI-assistants-requirements)
 
 **Development**
 - [Developer Guide](Developer-Guide)
@@ -32,6 +34,7 @@
   - [Coverage: design](Coverage-design)
   - [Debugging: design](Debugging-design)
   - [Monorepos and mixed frameworks: design](Monorepos-and-mixed-frameworks-design)
+  - [AI assistants: design](AI-assistants-design)
 
 [User guide](https://eshandias.github.io/live-test-runner/guide/) · [Report a bug](https://github.com/EshanDias/live-test-runner/issues/new/choose)
 
