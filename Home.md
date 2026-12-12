@@ -18,6 +18,7 @@ What each feature is for, how it behaves, and its limits. No code knowledge need
 - [Test runs](Test-runs): Start, batches that fit your machine, hanging tests, Stop
 - [Test Explorer and editor](Test-Explorer-and-editor): every test listed before it runs; icons, durations, `▶ Run` in the editor
 - [On-save reruns](On-save-reruns): save a file, only the affected tests run
+- [Ignoring tests](Ignoring-tests): leave a test, suite or file out until Stop; run only the ones you pick
 - [Results panel](Results-panel): results, console output and failures per test
 - [Coverage](Coverage): bars on every line, and the tests that ran it
 - [Debugging](Debugging): `▷ Debug` one test with breakpoints
@@ -29,7 +30,7 @@ What each feature is for, how it behaves, and its limits. No code knowledge need
 What the extension must do, each requirement linked to the tests that check it.
 
 - [Project-wide requirements](Project-wide-requirements): rules every feature follows (zero config, never touch the user's project, the resource budget…)
-- [Test runs](Test-runs-requirements) · [Test Explorer and editor](Test-Explorer-and-editor-requirements) · [On-save reruns](On-save-reruns-requirements) · [Results panel](Results-panel-requirements) · [Coverage](Coverage-requirements) · [Debugging](Debugging-requirements) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-requirements) · [AI assistants](AI-assistants-requirements)
+- [Test runs](Test-runs-requirements) · [Test Explorer and editor](Test-Explorer-and-editor-requirements) · [On-save reruns](On-save-reruns-requirements) · [Ignoring tests](Ignoring-tests-requirements) · [Results panel](Results-panel-requirements) · [Coverage](Coverage-requirements) · [Debugging](Debugging-requirements) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-requirements) · [AI assistants](AI-assistants-requirements)
 
 Requirements marked ⚠️ have no automated test yet.
 
@@ -40,7 +41,7 @@ How the code is organised and how to work on it.
 - [Developer guide](Developer-Guide): setup, build, logging, adding a framework, tests, releases
 - [Architecture](Architecture): packages, data model, execution flow, key decisions
 - Feature designs:
-  - [Test runs](Test-runs-design) · [Test Explorer and editor](Test-Explorer-and-editor-design) · [On-save reruns](On-save-reruns-design) · [Results panel](Results-panel-design) · [Coverage](Coverage-design) · [Debugging](Debugging-design) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-design) · [AI assistants](AI-assistants-design)
+  - [Test runs](Test-runs-design) · [Test Explorer and editor](Test-Explorer-and-editor-design) · [On-save reruns](On-save-reruns-design) · [Ignoring tests](Ignoring-tests-design) · [Results panel](Results-panel-design) · [Coverage](Coverage-design) · [Debugging](Debugging-design) · [Monorepos and mixed frameworks](Monorepos-and-mixed-frameworks-design) · [AI assistants](AI-assistants-design)
 - [Framework feature matrix](Framework-feature-matrix): what each framework supports
 - [AI context](AI-context): a dense summary of the codebase for AI coding assistants
 
