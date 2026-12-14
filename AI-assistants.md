@@ -5,7 +5,7 @@
 | | |
 |---|---|
 | **Who it is for** | Anyone who lets an AI assistant change code and wants it to check its work against the tests |
-| **Frameworks** | Jest (including Create React App), Vitest, Angular, pytest |
+| **Frameworks** | Jest (including Create React App), Vitest, Angular, pytest, Go |
 | **Requirements** | [AI assistants: requirements](AI-assistants-requirements) |
 | **How it is built** | [AI assistants: design](AI-assistants-design) |
 
